@@ -1,0 +1,84 @@
+Dnapsbasicfull_Mb32laion2b_SI5P1_pairwise:
+  experiment:
+    dataset_id: Dnapsbasicfull
+    model_id: Mb32laion2b
+    setup_id: SI5P1_forb
+    task: pairwise
+    session_ids:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+Dnapsbasicfull_Mb32datacomp_SI5P1_pairwise:
+  experiment:
+    dataset_id: Dnapsbasicfull
+    model_id: Mb32datacomp
+    setup_id: SI5P1_forb
+    task: pairwise
+    session_ids:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+Dnapsbasicfull_Mb16datacomp_SI5P1_pairwise:
+  experiment:
+    dataset_id: Dnapsbasicfull
+    model_id: Mb16datacomp
+    setup_id: SI5P1_forb
+    task: pairwise
+    session_ids:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+Dnapsbasicfull_Mb16laion2b_SI5P1_pairwise:
+  experiment:
+    dataset_id: Dnapsbasicfull
+    model_id: Mb16laion2b
+    setup_id: SI5P1_forb
+    task: pairwise
+    session_ids:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+Dnapsbasicfull_Ml14datacomp_SI5P1_pairwise:
+  experiment:
+    dataset_id: Dnapsbasicfull
+    model_id: Ml14datacomp
+    setup_id: SI5P1_forl
+    task: pairwise
+    session_ids:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+Dnapsbasicfull_Ml14laion2b_SI5P1_pairwise:
+  experiment:
+    dataset_id: Dnapsbasicfull
+    model_id: Ml14laion2b
+    setup_id: SI5P1_forl
+    task: pairwise
+    session_ids:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6

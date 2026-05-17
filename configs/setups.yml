@@ -1,0 +1,198 @@
+# Reusable setup definitions.
+# Referenced from experiments.yml via setup_id.
+# Layer values use relative depth: 0.0 = first block, 1.0 = last block, 0.5 = middle.
+# Set different batch sizes for different models.
+
+# I5P1: 5-pixel patch, 1-pixel padding
+SI5P1_forl:
+  run:
+    seed: 42
+    session_size: 5
+    batch_size: 128
+    n_trials: null
+    max_sessions: 5
+  layout:
+    item_patchN: 5
+    padding_patchN: 1
+
+  metrics:
+    - metric: cosine_similarity
+      variant: semi
+
+    - metric: attention_map
+      variant: 100_mean_cls
+      layer: 1.0
+      head_reduction: mean
+      query_token_index: 0
+      summary:
+        - mean
+
+    - metric: attention_rollout
+      variant: 070_max_cls
+      head_reduction: max
+      discard_ratio: 0.70
+      query_token_index: 0
+      summary:
+        - mean
+
+
+SI5P1_forb:
+  run:
+    seed: 42
+    session_size: 5
+    batch_size: 256
+    n_trials: null
+    max_sessions: 5
+  layout:
+    item_patchN: 5
+    padding_patchN: 1
+
+  metrics:
+    - metric: cosine_similarity
+      variant: semi
+
+    - metric: attention_map
+      variant: 100_mean_cls
+      layer: 1.0
+      head_reduction: mean
+      query_token_index: 0
+      summary:
+        - mean
+
+    - metric: attention_rollout
+      variant: 070_max_cls
+      head_reduction: max
+      discard_ratio: 0.70
+      query_token_index: 0
+      summary:
+        - mean
+
+
+# I8P1: 8-pixel patch, 1-pixel padding
+SI8P1_forl:
+  run:
+    seed: 42
+    session_size: 5
+    batch_size: 64
+    n_trials: null
+    max_sessions: 5
+  layout:
+    item_patchN: 8
+    padding_patchN: 1
+
+  metrics:
+    - metric: cosine_similarity
+      variant: semi
+
+    - metric: attention_map
+      variant: 100_mean_cls
+      layer: 1.0
+      head_reduction: mean
+      query_token_index: 0
+      summary:
+        - mean
+
+    - metric: attention_rollout
+      variant: 070_max_cls
+      head_reduction: max
+      discard_ratio: 0.70
+      query_token_index: 0
+      summary:
+        - mean
+
+
+SI8P1_forb:
+  run:
+    seed: 42
+    session_size: 5
+    batch_size: 128
+    n_trials: null
+    max_sessions: 5
+  layout:
+    item_patchN: 8
+    padding_patchN: 1
+
+  metrics:
+    - metric: cosine_similarity
+      variant: semi
+
+    - metric: attention_map
+      variant: 100_mean_cls
+      layer: 1.0
+      head_reduction: mean
+      query_token_index: 0
+      summary:
+        - mean
+
+    - metric: attention_rollout
+      variant: 070_max_cls
+      head_reduction: max
+      discard_ratio: 0.70
+      query_token_index: 0
+      summary:
+        - mean
+
+
+# Natural: original image size
+SNatural_forl: 
+  run:
+    seed: 42
+    session_size: 5
+    batch_size: 64 
+    n_trials: null
+    max_sessions: 5
+  layout: # using default sizes
+    item_patchN: null
+    padding_patchN: null
+
+  metrics:
+    - metric: cosine_similarity
+      variant: semi
+
+    - metric: attention_map
+      variant: 100_mean_cls
+      layer: 1.0
+      head_reduction: mean
+      query_token_index: 0
+      summary:
+        - mean
+
+    - metric: attention_rollout
+      variant: 070_max_cls
+      head_reduction: max
+      discard_ratio: 0.70
+      query_token_index: 0
+      summary:
+        - mean
+
+
+SNatural_forb: 
+  run:
+    seed: 42
+    session_size: 5
+    batch_size: 128 
+    n_trials: null
+    max_sessions: 5 
+  layout: # using default sizes
+    item_patchN: null
+    padding_patchN: null
+
+  metrics:
+    - metric: cosine_similarity
+      variant: semi
+
+    - metric: attention_map
+      variant: 100_mean_cls
+      layer: 1.0
+      head_reduction: mean
+      query_token_index: 0
+      summary:
+        - mean
+
+    - metric: attention_rollout
+      variant: 070_max_cls
+      head_reduction: max
+      discard_ratio: 0.70
+      query_token_index: 0
+      summary:
+        - mean

@@ -1,0 +1,23 @@
+# Dataset registry.
+# Keys are dataset_id values used throughout the pipeline.
+# subset: key in data/{dataset_name}/subset.yml; null means use all items.
+
+Doasisfull:
+  name: OASIS
+  subset: null
+
+Demomadridfull:
+  name: EmoMadrid
+  subset: null
+
+Dnapsbasicfull:
+  name: NAPS
+  subset: basic_all
+
+Dnapshumanfull:
+  name: NAPS
+  subset: human_all
+
+Dnapsall:
+  name: NAPS
+  subset: all
